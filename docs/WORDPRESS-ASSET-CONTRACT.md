@@ -11,6 +11,13 @@ artifacts and frozen prior candidates remain unchanged.
 The owner approved the [opaque override policy](releases/1.1.6/OVERRIDE-POLICY.md)
 on 2026-11-12; its exception is separate from default conditional loading.
 
+## Clock link in project acceptance
+
+The project owner accepts the existing default link from the displayed time to
+`https://utctime.info/` in standalone HTML and WordPress. For RC18 and future
+candidates with the same behavior, exclude this link from project defect counts
+and release blockers. This decision applies to the project's own acceptance criteria.
+
 ## Mandatory main-script compatibility gate
 
 This permanent requirement applies to every widget release candidate and every
