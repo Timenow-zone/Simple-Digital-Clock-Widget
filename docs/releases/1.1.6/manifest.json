@@ -1,14 +1,14 @@
 {
   "version": "1.1.6",
-  "revision": "rc18",
+  "revision": "rc19",
   "widget": "0.8.4",
   "widget_source_commit": "b1af416e8373bc0bec0163ee36a03507f3ddcaaa",
-  "source_base_commit": "94db2495c9547b993e835a2150ce647abbe9e065",
+  "source_base_commit": "596019b8b4d92444dfe59d0ade903a602b121681",
   "source_dirty": true,
-  "source_state": "Build-time source metadata retained from the frozen RC18 manifest; the production PR receipt identifies the containing commit and exact final HEAD",
-  "archive": "simple-digital-clock-1.1.6-rc18.zip",
-  "archive_path": ".local/packages/simple-digital-clock-1.1.6-rc18.zip",
-  "archive_sha256": "b59adf31cf9b9f8e7826e2540c81a3621d673c44f2eae65145b96a6b2b353429",
+  "source_state": "Exact per-file hashes identify the candidate; source_base_commit identifies its checkout base",
+  "archive": "simple-digital-clock-1.1.6-rc19.zip",
+  "archive_path": ".local/packages/simple-digital-clock-1.1.6-rc19.zip",
+  "archive_sha256": "cacf78fee72dc848de5cc4e1acc29021030fabd9793a92a69122ef59147295cf",
   "archive_bytes": 82060,
   "file_count": 20,
   "files": {
@@ -30,28 +30,13 @@
     "includes/simple-digital-clock-save-guard.php": "5362c551e54fed9e6a1ca44baba8b22d7c79c381668e3ec36f98ccc4a1d69f2d",
     "index.php": "26b2a4e76abd653290e79e2867a1ff482e738718603f013977bf77336c07da69",
     "languages/simple-digital-clock.pot": "e4f1c7c2c575c3a1a134921c78c5bf09e86cc6c9ac8aed957ef0e5397aec08ff",
-    "readme.txt": "1a68ff5a34e4e514dabdbebb50ddb021c05cda304e807a4b6ebfb6596479cdae",
+    "readme.txt": "9540f63bfc25e4ce216143a91539fe235e0116b69f5cf57c7637c347fd9a208b",
     "widget_init.php": "fd35e4945362526241d7fc213bc10fc4995315f0907408aa234283608de9effc"
   },
   "published": false,
   "shared_runtime_changed": false,
   "database_migration": false,
-  "acceptance": "LOCAL_FUNCTIONAL_PASS_WITH_ATTRIBUTED_INHERITED_DIAGNOSTICS_HOSTED_CI_PENDING",
-  "cdn_delivery": "PENDING",
-  "runtime_comparison_baseline_commit": "94db2495c9547b993e835a2150ce647abbe9e065",
-  "acceptance_reports": [
-    "FINAL-ACCEPTANCE-RC18.md",
-    "LOCAL-ACCEPTANCE-RC18.md",
-    "ENCODE-DIAGNOSTIC-RC18.md",
-    "FINAL-PR-RC18.md"
-  ],
-  "changed_files_from_rc12": [
-    "assets/admin/js/simple-digital-clock-save-guard.js",
-    "includes/simple-digital-clock-kses.php",
-    "includes/simple-digital-clock-save-guard.php",
-    "languages/simple-digital-clock.pot",
-    "readme.txt",
-    "widget_init.php"
-  ],
-  "change_scope": "WordPress stale Classic save/autosave protection, inert supported comment examples, neighboring clock preservation, translations and release notice. Shared runtime, loader, Gutenberg and TinyMCE helper remain byte-identical to RC12; the complete production PR includes the earlier accepted shared 0.8.4 changes."
+  "acceptance": "LOCAL_GO_NATIVE_WORDPRESS_UPDATER",
+  "cdn_delivery": "VERIFIED_EXISTING_0.8.4_DELIVERY",
+  "tested_up_to": "7.2"
 }

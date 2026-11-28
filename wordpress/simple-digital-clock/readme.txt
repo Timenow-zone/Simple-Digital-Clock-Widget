@@ -2,7 +2,7 @@
 Contributors: falselight
 Tags: clock, digital clock, local times, current time, world clock
 Donate link: https://utctime.info/
-Tested up to: 7.1
+Tested up to: 7.2
 Requires at least: 6.3
 Requires PHP: 7.0
 Stable tag: 1.1.6
