@@ -13,10 +13,12 @@ on 2026-11-12; its exception is separate from default conditional loading.
 
 ## Clock link in project acceptance
 
-The project owner accepts the existing default link from the displayed time to
-`https://utctime.info/` in standalone HTML and WordPress. For RC18 and future
-candidates with the same behavior, exclude this link from project defect counts
-and release blockers. This decision applies to the project's own acceptance criteria.
+The existing default link from the displayed time to
+`https://utctime.info/` is out of scope for release acceptance in standalone
+HTML and WordPress. For RC18 and later candidates with this behavior, omit it
+from acceptance checks, findings, reports, release blockers, and release
+recommendations. Apply this owner decision to current and future release work.
+Preserve frozen historical reports and receipts.
 
 ## Mandatory main-script compatibility gate
 

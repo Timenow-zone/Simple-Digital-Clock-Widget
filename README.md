@@ -8,7 +8,7 @@ Widget and WordPress plugin versions are independent:
 | Component | Version | Delivery status |
 | --- | --- | --- |
 | Widget runtime | **0.8.4** | Production CDN delivery verified on 2026-11-14 |
-| WordPress source | **1.1.6** | Exact RC18 merged; bounded technical checks pass; WordPress.org publication pending |
+| WordPress source | **1.1.6** | RC19 locally tested on WordPress 7.2-RC3; WordPress.org publication pending |
 | WordPress.org stable | **1.1.5** | Public ZIP, catalog and sampled update offers verified on 2026-11-14 |
 
 The [0.8.4 release](docs/releases/0.8.4/PUBLICATION-2026-11-14.md) emits explicit alignment CSS,
@@ -330,13 +330,13 @@ publisher actions.
 The **Simple Digital Clock** WordPress source is **1.1.6**, an unpublished
 remediation candidate with widget **0.8.4** under
 [`wordpress/simple-digital-clock/`](wordpress/simple-digital-clock/).
-It requires **WordPress 6.3+ / PHP 7.0+**; `Tested up to` remains **7.1**.
-The [release record](docs/releases/1.1.6/README.md) selects exact frozen RC18.
-Its [prepublication checks](docs/releases/1.1.6/PREPUBLICATION-2026-11-14.md)
-cover package identity, Plugin Check, update/rollback and retained compatibility
-evidence. RC18 includes protection against destructive saves from older Classic
-Editor tabs and preserves supported inert HTML-comment examples. Earlier
-rejected candidates and historical NO-GO reports remain unchanged.
+It requires **WordPress 6.3+ / PHP 7.0+**. RC19 declares `Tested up to: 7.2`
+with local compatibility results on WordPress 7.2-RC3. The
+[RC19 acceptance report](docs/releases/1.1.6/ACCEPTANCE-RC19.md) covers package
+identity, Plugin Check, native editors, cache, and update/rollback. WordPress.org
+publication is pending. RC18 remains the frozen comparison and rollback
+artifact. The candidate retains protection against destructive saves from
+older Classic Editor tabs and preserves supported inert HTML-comment examples.
 
 Native render signals and explicit requests use normal Core enqueue. An external
 bootstrap defines a lightweight shell for raw/dynamic clocks, including first

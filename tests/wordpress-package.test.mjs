@@ -52,6 +52,10 @@ test("WordPress source matches its release manifest and immutable widget bundle"
     "WordPress must ship the exact accepted versioned widget",
   );
   const readme = await readFile(path.join(root, "README.md"), "utf8");
+  const pluginReadme = await readFile(path.join(plugin, "readme.txt"), "utf8");
+  assert.match(manifest.tested_up_to, /^\d+\.\d+$/, "Record the tested WordPress version in the release manifest");
+  assert.equal(pluginReadme.match(/^Tested up to:[\t ]*(\S+)$/m)?.[1], manifest.tested_up_to);
+  assert.ok(readme.includes(`\`Tested up to: ${manifest.tested_up_to}\``), "README must report the packaged compatibility metadata");
   const pkg = JSON.parse(await readFile(path.join(root, "package.json"), "utf8"));
   for (const [component, currentVersion] of [["Widget runtime", pkg.version], ["WordPress source", version]]) {
     const row = readme.split("\n")

@@ -5,7 +5,7 @@ This repository contains two independently versioned components:
 | Component | Source | Version | License |
 | --- | --- | --- | --- |
 | JavaScript widget | `../src/` | `../package.json` (`0.8.4`, production CDN verified on 2026-11-14) | MIT, as declared in the widget package |
-| WordPress plugin | `simple-digital-clock/` | Plugin header and `readme.txt` (`1.1.6`, exact RC18 merged; WordPress.org publication pending) | GPLv2 or later; see `simple-digital-clock/LICENSE` |
+| WordPress plugin | `simple-digital-clock/` | Plugin header and `readme.txt` (`1.1.6`, RC19 locally tested on WordPress 7.2-RC3; WordPress.org publication pending) | GPLv2 or later; see `simple-digital-clock/LICENSE` |
 
 The existing widget build, demo, and release scripts retain their current paths.
 The WordPress directory is the installable plugin root, including its bundled widget.
@@ -59,7 +59,7 @@ No polling, browser API replacement or full-response buffer
 is used. Saved blocks and raw HTML retain their settings and schema. See the
 [asset contract](../docs/WORDPRESS-ASSET-CONTRACT.md).
 
-Selected [RC18](../docs/releases/1.1.6/RC18.md) retains the exact widget 0.8.4
+The [RC19 candidate](../docs/releases/1.1.6/ACCEPTANCE-RC19.md) retains the exact widget 0.8.4
 and adds the accepted Classic stale-save and comment-preservation corrections.
 The [prepublication record](../docs/releases/1.1.6/PREPUBLICATION-2026-11-14.md)
 binds all twenty files to the frozen archive and records current Plugin Check,

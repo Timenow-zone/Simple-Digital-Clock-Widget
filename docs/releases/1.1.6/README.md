@@ -1,6 +1,13 @@
 # WordPress 1.1.6 release preparation
 
-## Current RC18 preparation
+## RC19 acceptance
+
+[RC19](ACCEPTANCE-RC19.md) updates the packaged compatibility metadata to
+`Tested up to: 7.2`. Local acceptance uses the exact official WordPress 7.2-RC3
+archive. WordPress.org publication is pending. The frozen
+[RC18 manifest](manifest-rc18.json) remains the comparison and rollback record.
+
+## Historical RC18 preparation
 
 Current candidate: **EXACT RC18 MERGED; BOUNDED TECHNICAL CHECKS PASS;
 ADMIN DIAGNOSTICS ATTRIBUTED; SHARED 0.8.4 DELIVERED;
@@ -16,7 +23,7 @@ The [RC18 production PR gate](FINAL-PR-RC18.md) binds the unchanged twenty-file
 package to PR #20. It merged as `ffb95e60a1db82b6535894db90f19da8be978564`;
 both required checks pass on the [exact main run](https://github.com/Timenow-zone/Simple-Digital-Clock-Widget/actions/runs/43624328841).
 The frozen [manifest](manifest-rc18.json), ZIP and runtime are not rebuilt or
-repacked. The mutable selection manifest describes the RC12-to-RC18 increment;
+repacked. The RC18 selection manifest described the RC12-to-RC18 increment;
 the full production PR still carries the previously accepted shared 0.8.4 work.
 The [0.8.4 delivery record](../0.8.4/PUBLICATION-2026-11-14.md) confirms the
 production CDN and all six HTML/WordPress browser combinations.
