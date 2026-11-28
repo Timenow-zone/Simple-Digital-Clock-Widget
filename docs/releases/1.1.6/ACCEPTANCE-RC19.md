@@ -1,7 +1,9 @@
 # WordPress 1.1.6 RC19 acceptance
 
-**RC19 local release acceptance.** The exact package passed the WordPress
-7.2-RC3 scenarios recorded below. Hosted checks are tracked on the release PR.
+**GO for the exact RC19 package through the native WordPress updater.**
+This compatibility result covers WordPress 7.2-RC3. Required hosted checks
+are tracked on [PR #23](https://github.com/Timenow-zone/Simple-Digital-Clock-Widget/pull/23).
+Publication remains a separate step.
 
 ## Frozen inputs
 
@@ -55,14 +57,50 @@ Local evidence is retained under `.local/rc19-evidence`,
 `.local/candidate-rc19-orders-20261128-a/evidence`, and
 `.local/rc19-multisite/evidence` on the acceptance machine.
 
-## Publication decision
+## Final acceptance
 
-This is a scoped local result. The full Classic stale-tab and old-writer
-cross-browser matrices, the six-clock Header matrix and a fresh POT generation
-from the extracted archive were outside the executed scope. POT and translation
-contracts passed against the package source, which matches the ZIP byte for
-byte. Final WordPress 7.2 acceptance still requires the exact final Core archive.
-The `Repository checks` and `Browser tests` checks require the final RC19 PR HEAD.
-The archive and rollback inputs are prepared. The owned test services were
-stopped with local database files and receipts retained. No merge, SVN
-publication or Cloudflare deployment was performed.
+- The six-clock Header save, reopen and frontend checks passed on
+  Twenty Twenty-Three on 6.3.14 and Ipsum on 7.2-RC3 in all three browsers.
+  Chrome, Firefox and WebKit verified the stored clock settings and the exact
+  frontend script. A WebKit navigation control recorded 19 Core CSS access
+  errors in each fast-navigation run, with the plugin active and inactive.
+  The settled-navigation runs each recorded zero.
+- Administrator and Author used the Classic Editor with both Core/plugin
+  update orders in Chrome, Firefox and WebKit. The 12-cell matrix preserved
+  all four clocks on the accepted runs. An initial Administrator Core-first
+  CLI run returned HTTP 200 and removed four clocks from a disposable post.
+  The same cell passed after a fresh run and via the authenticated HTTP Core
+  updater. The initial failure remains in the evidence.
+- Chrome, Firefox and WebKit each passed 14 bounded native old-writer saves
+  after files-only rollback. Reupdate passed on both primary sites, followed
+  by 18 successful reads. The known backslash group stayed outside the
+  old-writer save set and was included in the final read.
+- WP-CLI regenerated the POT from the extracted RC19 ZIP. All 71 entries
+  matched the packaged catalog, including contexts, plurals, references
+  and flags.
+
+## Updating from outside the web process
+
+The disposable Apache control isolated the CLI failure. With
+`opcache.revalidate_freq=120`, the CLI Core upgrader installed the exact
+RC19 files while Apache still executed the cached 1.1.5 entry point. The
+HTTP probe saw the new file hash alongside the absent save guard. The
+unprotected stale form returned HTTP 200 and removed all four clocks.
+The authenticated HTTP Core updater exposed the new save guard in Apache
+before the stale form was submitted. The same four-clock form returned
+HTTP 409 and preserved the saved post. Under the same setting, recycling
+only the HTTP service after the CLI update also loaded the guard and returned
+HTTP 409 with all four clocks intact.
+
+For CLI or file-based updates, invalidate or recycle the serving PHP workers'
+OPcache before reopening editor writes. Confirm that the serving PHP process
+loads the new plugin. Disk identity alone is insufficient for this check.
+The earliest data-loss run used the default two-second revalidation interval.
+Its serving cache state was not captured. The controlled reproduction
+establishes the mechanism and the deployment boundary.
+
+Follow-up evidence is retained under `.local/rc19-closure` and the
+`.local/candidate-rc19-final-*` run directories. Final WordPress 7.2
+acceptance still requires the exact final Core archive. The archive and
+rollback inputs are prepared. No merge, SVN publication or Cloudflare
+deployment was performed.

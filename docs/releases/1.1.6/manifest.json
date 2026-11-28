@@ -36,7 +36,7 @@
   "published": false,
   "shared_runtime_changed": false,
   "database_migration": false,
-  "acceptance": "LOCAL_ACCEPTANCE_RECORDED",
+  "acceptance": "LOCAL_GO_NATIVE_WORDPRESS_UPDATER",
   "cdn_delivery": "VERIFIED_EXISTING_0.8.4_DELIVERY",
   "tested_up_to": "7.2"
 }
